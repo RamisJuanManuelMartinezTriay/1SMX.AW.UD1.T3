@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ca">
+<style>
+ table, th, td {
+   border: 1.5px solid;
+   empty-cells: hide
+ }
+ table {
+  margin-bottom: 20px;
+ }
+th, td {
+  padding: 3px;
+} 
+
+</style>
+
+<body>
+
+    <h1> Menú </h1>
+    <ol>
+        <li><a href="#taula-a">Taula A. Estructura</a></li>
+        <li><a href="example.com">Taula B. Resultat</a></li>
+        <li><a href="example.com">Objecte Insertat</a></li>
+    </ol>   
+
+    </table>
+        <table id="taula-a">
+        <caption>Taula A. Estructura</caption>
+                <tr>
+            <td rowspan="3" style="background-color: #2200ff; width: 35%; height: 150px; vertical-align: top; text-align: center;">
+                Aquí va el menú
+            </td>
+            <td colspan="2" style="background-color: #ff0000; height: 30px; vertical-align: middle;">
+                Aquí provar alguns estils de lletres
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="background-color: #a6a6a6; height: 30px; vertical-align: middle; text-align: right;">
+                Aquí provar tots els tipus d'enllaços
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="background-color: #ff007f; width: 35%; vertical-align: top; text-align: left;">
+                Exemple de llistes ordenades
+            </td>
+            <td rowspan="3" style="background-color: #00e639; width: 35%; vertical-align: bottom; text-align: right;">
+                Exemple de llistes desordenades
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="background-color: #ffff00; height: 150px; vertical-align: top; text-align: center;">
+                Inserirem un altre taula
+            </td>
+        </tr>
+        <tr style="height: 45px;"></tr> <!-- Per a ampliar el tamany vertical de les cel·les rosa i verda -->
+        <tr>
+            <td colspan="2" style="background-color: #2200ff; height: 50px; vertical-align: middle; text-align: center;">
+                Inserirem una imatge
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" style="background-color: lightblue; vertical-align: middle; text-align: center;">
+                Aquí hi anirà el codi font
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
