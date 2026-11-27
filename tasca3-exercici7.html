@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ca">
+<style>
+ table, th, td {
+   border: 1.5px solid;
+   empty-cells: hide
+ }
+ table {
+  margin-bottom: 20px;
+ }
+th, td {
+  padding: 3px;
+} 
+
+</style>
+
+<body>
+
+    <h1 id="menu"> Menú </h1>
+    <ol>
+        <li><a href="#taula-a">Taula A. Estructura</a></li>
+        <li><a href="example.com">Taula B. Resultat</a></li>
+        <li><a href="example.com">Objecte Insertat</a></li>
+    </ol>   
+
+    </table>
+        <table id="taula-a">
+        <caption>Taula A. Estructura</caption>
+                <tr>
+            <td rowspan="3" style="background-color: #2200ff; width: 35%; height: 150px; vertical-align: top; text-align: center;">
+                <form action="mailto:example.com" method="get" enctype="text/plain" name="f1">
+                <strong>Formulari</strong> <!-- Exemple a la diapositiva 14 de "2SMX.AW.UD1.6 HTML 2a part"-->
+                <br><label for="nom">Nom:</label><input type="text" id="nom" name="nom" size="10" maxsize="25" /> <br />
+                <label for="pwd">PWD:</label><input type="password" name="pwd" id="pwd" size="10" maxsize="25" /> <br />
+                <label for="sqr">SQR:</label> <textarea name="sqr" id="sqr" cols="10" rows="2"> </textarea> <br />
+                Professió: &nbsp; <input type="checkbox" name="estu" id="estu" value="1"  checked="checked" /> <label for="estu">Estudiant</label>
+                <input type="checkbox" name="currant" id="currant" value="2" /> <label for="currant">Treball</label> <br />
+                Estat Civil: &nbsp;<input type="radio" name="casat" id="casat" value="Si"/> <label "casat">Si</label>
+                <input type="radio" name="casat" id="solter" value="NO" checked="checked"  /> <label for="solter">No</label><br />
+               <label for="edat">Edat:&nbsp;</label><select name="edat" id="edat">
+               <option value="1">Entre 10 i 15</option> <option value="2" selected="selected">Entre 16 i 20</option>
+               <option value="3">Major de 20</option> </select> <br />
+               <input type="hidden" name="actitud" value="bona" /> <input type="submit" value="Enviar" onclick="comprovar();"/>
+               <input type="reset" value="Borrar" /> 
+               </form>
+
+            </td>
+            <td colspan="2" style="background-color: #ff0000; height: 30px; vertical-align: middle;">
+                <strong>Aquí provar tots els estils de lletres</strong>
+                <p><i>Text en cursiva</i>, <small>text petit</small>, <del>text eliminat</del>, <sub>text en subscript</sub>, <sup>i en superscript</sup>. <mark style="background: #00fbff">Text subratllat</mark>, <u>Text subratllat (underlined)</u></p>
+
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="background-color: #a6a6a6; height: 30px; vertical-align: middle; text-align: right;">
+                <strong>Aquí provar tots els tipus d'enllaços</strong>
+                <br><a href="#menu"> Tornar al menú</a> | <a href="#taula-a">Taula A. Estructura</a> | <a href="https://www.google.com">Google</a> | <a href="https://calendar.google.com">Calendari</a>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="background-color: #ff007f; width: 35%; vertical-align: top; text-align: left;">
+                <strong>Exemple de llistes ordenades</strong>
+                <ol>
+                    <li> Aplicacions Web</li>
+                    <li> Sistemes operatius en xarxa</li>
+                    <li> Seguretat</li>
+                    <li> Bases de dades</li>
+                </ol>
+            </td>
+            <td rowspan="3" style="background-color: #00e639; width: 35%; vertical-align: bottom;">
+                <strong>Exemple de llistes desordenades</strong>
+                <ul>
+                    <li> Aplicacions Web</li>
+                    <li> Sistemes operatius en xarxa</li>
+                    <li> Seguretat</li>
+                    <li> Bases de dades</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="background-color: #ffff00; height: 150px; vertical-align: top; text-align: center;">
+            <strong>Inserirem un altre taula</strong>
+            <table>
+            <caption> Taula Prova </caption>
+            	<tr><td colspan="2" colspan="2">A</td><td rowspan="2">B</td><td rowspan="2">C</td><td>D</td></tr>
+	            <tr><td rowspan="2" colspan="2">E</td><td rowspan="3">F</td></tr>
+	            <tr><td rowspan="3" colspan="2">G</td></tr>
+	            <tr><td rowspan="2">H</td><td rowspan="2">I</td></tr>
+	            <tr><td>J</td></tr>
+            </table>
+            </td>
+        </tr>
+        <tr style="height: 45px;"></tr> <!-- Per a ampliar el tamany vertical de les cel·les rosa i verda -->
+        <tr>
+            <td colspan="2" style="background-color: #2200ff; height: 50px; vertical-align: middle; text-align: center;">
+                Inserirem una imatge
+                <img src="exemple-imatge-al-mateix-directori.webp" width="40">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" style="background-color: lightblue; vertical-align: middle; text-align: center;">
+                <strong>Aquí hi anirà el codi font</strong>
+                <br><code> function.comprovar.........</code>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
